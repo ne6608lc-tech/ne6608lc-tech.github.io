@@ -1,0 +1,53 @@
+/* 正式版专用配色。尺寸、排版、交互和数据逻辑沿用原样式。 */
+:root {
+  --bg: #f2f2f7;
+  --white: #fff;
+  --ink: #1c1c1e;
+  --muted: #6e6e73;
+  --line: #e5e5ea;
+  --green: #007aff;
+  --green-dark: #0066cc;
+  --pale: #eaf3ff;
+  --orange: #ff9500;
+  --shadow: 0 10px 32px rgba(28, 28, 30, .045);
+}
+
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {outline-color:#80bcff}
+.brand small, .breadcrumb, .nav-label {color:#8e8e93}
+.breadcrumb span {color:#c7c7cc}
+.nav-item {color:#636366}
+.nav-item:hover, .button:hover {background:#f2f2f7}
+.sidebar-bottom, .sidebar-bottom[data-action]:hover, .data-path, .highlight, .icon-button {background:#f2f2f7}
+.demo-dot {background:#ff9500;box-shadow:0 0 0 4px #fff1dc}
+.avatar {background:#eaf3ff;color:#0066cc}
+.hero {background:#fff}
+.hero:before, .hero:after {background:transparent}
+.hero p, .hero-stat {color:#636366}
+.progress-track {background:#e5e5ea}
+.check {border-color:#aeaeb2}
+.done .row-title {color:#8e8e93}
+.row-actions button {color:#8e8e93}
+.pill {background:#eaf8ed;color:#248a3d}
+.pill.orange {background:#fff3e5;color:#b76400}
+.pill.blue {background:#eaf3ff;color:#0066cc}
+.meal-icon {background:#f2f2f7}
+.plan-banner {background:#f7f7fa;border-color:#e5e5ea}
+.workout-icon {background:#eaf3ff}
+.empty {border-color:#d1d1d6}
+dialog {box-shadow:0 25px 85px rgba(28, 28, 30, .2)}
+dialog::backdrop {background:rgba(28, 28, 30, .38)}
+.field input, .field textarea, .field select {border-color:#d1d1d6}
+#toast {background:#1c1c1e}
+.calendar-day.complete {background:#f0faf2;border-color:#d7f1dd}
+.calendar-day.complete small {color:#248a3d}
+.calendar-day.today {background:#eaf3ff;border-color:#b8d9ff}
+.photo-placeholder, .meal-photo img {background:#f2f2f7}
+.photo-placeholder {color:#8e8e93;border-color:#d1d1d6}
+.food-row button {color:#8e8e93}
+#camera-video {background:#1c1c1e}
+.calorie-card.intake, .calorie-card.burned {background:#fff;border-color:var(--line)}
+.weight-chart {background:#fff}
+.word-filter.active {border-color:#b8d9ff}
+.word-search input {border-color:#d1d1d6}
+.sync-panel{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.sync-panel h3{font-size:16px;margin:0 0 7px}
